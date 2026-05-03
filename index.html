@@ -27,7 +27,6 @@
     min-height: 100vh;
   }
 
-  /* HEADER */
   .header {
     background: var(--dark);
     padding: 48px 24px 40px;
@@ -77,7 +76,6 @@
     font-weight: 300;
   }
 
-  /* FILTERS */
   .filters-wrap {
     background: var(--white);
     border-bottom: 1px solid var(--card-border);
@@ -156,7 +154,6 @@
 
   .reset-btn:hover { background: var(--coral); color: white; }
 
-  /* RESULTS BAR */
   .results-bar {
     max-width: 1100px;
     margin: 28px auto 0;
@@ -179,7 +176,6 @@
     font-weight: 600;
   }
 
-  /* GRID */
   .grid {
     max-width: 1100px;
     margin: 20px auto 60px;
@@ -189,7 +185,6 @@
     gap: 20px;
   }
 
-  /* CARD */
   .card {
     background: var(--white);
     border: 1px solid var(--card-border);
@@ -260,7 +255,6 @@
     margin-bottom: 18px;
   }
 
-  /* EARNINGS */
   .earnings {
     background: var(--light-bg);
     border-radius: 8px;
@@ -295,7 +289,6 @@
 
   .earnings-val.ceiling { color: var(--teal); }
 
-  /* REQUIREMENTS */
   .requirements {
     margin-bottom: 16px;
     display: flex;
@@ -325,7 +318,6 @@
     margin-right: 4px;
   }
 
-  /* RATINGS */
   .ratings {
     display: flex;
     gap: 12px;
@@ -350,27 +342,8 @@
     color: var(--mid);
   }
 
-  .rating-stars {
-    font-size: 13px;
-    letter-spacing: 1px;
-  }
+  .rating-stars { font-size: 13px; letter-spacing: 1px; }
 
-  /* TIMELINE TAG */
-  .timeline-tag {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    padding: 3px 8px;
-    border-radius: 4px;
-    background: var(--cream);
-    color: var(--mid);
-    display: none;
-  }
-
-  /* NO RESULTS */
   .no-results {
     grid-column: 1 / -1;
     text-align: center;
@@ -386,26 +359,15 @@
     margin-bottom: 8px;
   }
 
-  /* FOOTER */
   .footer {
     background: var(--dark);
     padding: 32px 24px;
     text-align: center;
   }
 
-  .footer p {
-    font-size: 13px;
-    color: var(--warm-grey);
-    line-height: 1.6;
-  }
-
+  .footer p { font-size: 13px; color: var(--warm-grey); line-height: 1.6; }
   .footer strong { color: var(--coral); }
-
-  .footer a {
-    color: var(--teal);
-    text-decoration: none;
-    font-weight: 500;
-  }
+  .footer a { color: var(--teal); text-decoration: none; font-weight: 500; }
 
   @media (max-width: 600px) {
     .filters-inner { flex-direction: column; align-items: flex-start; }
@@ -431,6 +393,7 @@
       <button class="pill" onclick="setFilter('category', 'success', this)">🤝 Customer Success</button>
       <button class="pill" onclick="setFilter('category', 'tech', this)">💻 Tech</button>
       <button class="pill" onclick="setFilter('category', 'marketing', this)">📣 Marketing</button>
+      <button class="pill" onclick="setFilter('category', 'design', this)">🎨 Design & Video</button>
       <button class="pill" onclick="setFilter('category', 'ops', this)">🗂️ Operations</button>
       <button class="pill" onclick="setFilter('category', 'support', this)">🎧 Support</button>
       <button class="pill" onclick="setFilter('category', 'education', this)">📚 Education</button>
@@ -465,7 +428,7 @@
 </div>
 
 <div class="results-bar">
-  <p class="results-count"><strong id="count">18</strong> roles found</p>
+  <p class="results-count"><strong id="count">21</strong> roles found</p>
 </div>
 
 <div class="grid" id="grid">
@@ -481,28 +444,16 @@
     </div>
     <p class="card-desc">You receive warm pre-qualified leads and close them into high-ticket programmes, coaching, SaaS, or services. Commission-based — ceiling is unlimited for top performers.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€2,000–€4,000/mo</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€10,000–€20,000+/mo</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€2,000–€4,000/mo</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€10,000–€20,000+/mo</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None required</span></div>
       <div class="req-row"><span class="req-icon">💼</span><span><span class="req-label">Experience:</span> Not fully entry-level — expect to start as a setter first. Sales or customer-facing background helps</span></div>
     </div>
     <div class="ratings">
-      <div class="rating-item">
-        <span class="rating-label">WFA Viability</span>
-        <span class="rating-stars">⭐⭐⭐⭐⭐</span>
-      </div>
-      <div class="rating-item">
-        <span class="rating-label">AI-Proof</span>
-        <span class="rating-stars">🛡️🛡️🛡️🛡️🛡️</span>
-      </div>
+      <div class="rating-item"><span class="rating-label">WFA Viability</span><span class="rating-stars">⭐⭐⭐⭐⭐</span></div>
+      <div class="rating-item"><span class="rating-label">AI-Proof</span><span class="rating-stars">🛡️🛡️🛡️🛡️🛡️</span></div>
     </div>
   </div>
 
@@ -517,14 +468,8 @@
     </div>
     <p class="card-desc">You warm up cold or semi-warm leads, qualify them, and book calls for closers. High volume, lower pay — the classic stepping stone into closing.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€1,500–€3,000/mo</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€4,000–€6,000/mo</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€1,500–€3,000/mo</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€4,000–€6,000/mo</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None</span></div>
@@ -547,14 +492,8 @@
     </div>
     <p class="card-desc">Prospects, cold calls, cold emails, and books meetings for Account Executives. The corporate entry point into sales with a clear career ladder.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting OTE</span>
-        <span class="earnings-val">€55,000–€70,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling OTE</span>
-        <span class="earnings-val ceiling">€85,000–€100,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting OTE</span><span class="earnings-val">€55,000–€70,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling OTE</span><span class="earnings-val ceiling">€85,000–€100,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None required — LinkedIn profile and communication skills matter more</span></div>
@@ -577,14 +516,8 @@
     </div>
     <p class="card-desc">You own a revenue number, run demos, negotiate deals, and sign contracts. The most lucrative structured sales role — unlimited upside at enterprise level.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting OTE</span>
-        <span class="earnings-val">€70,000–€100,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling OTE</span>
-        <span class="earnings-val ceiling">€150,000–€250,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting OTE</span><span class="earnings-val">€70,000–€100,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling OTE</span><span class="earnings-val ceiling">€150,000–€250,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — track record and quota attainment speak loudest</span></div>
@@ -607,14 +540,8 @@
     </div>
     <p class="card-desc">Onboards clients, runs check-ins, monitors usage, reduces churn, and grows accounts. The core SaaS retention role — relationship-driven and judgment-heavy.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting base</span>
-        <span class="earnings-val">€45,000–€65,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Senior ceiling</span>
-        <span class="earnings-val ceiling">€100,000–€140,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting base</span><span class="earnings-val">€45,000–€65,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Senior ceiling</span><span class="earnings-val ceiling">€100,000–€140,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> No specific degree required</span></div>
@@ -637,14 +564,8 @@
     </div>
     <p class="card-desc">Owns renewals and upsells. Sits between customer success and sales — you hold relationships while also carrying a commercial target.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting base</span>
-        <span class="earnings-val">€45,000–€60,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling OTE</span>
-        <span class="earnings-val ceiling">€100,000–€130,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting base</span><span class="earnings-val">€45,000–€60,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling OTE</span><span class="earnings-val ceiling">€100,000–€130,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None required</span></div>
@@ -667,14 +588,8 @@
     </div>
     <p class="card-desc">Builds digital products — frontend, backend, or full-stack. Most in-demand tech role globally. Bootcamp graduates regularly hired — portfolio matters more than credentials.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Junior starting</span>
-        <span class="earnings-val">€50,000–€75,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Senior ceiling</span>
-        <span class="earnings-val ceiling">€130,000–€200,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Junior starting</span><span class="earnings-val">€50,000–€75,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Senior ceiling</span><span class="earnings-val ceiling">€130,000–€200,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> No degree — portfolio of built projects is the credential. Bootcamps are legitimate</span></div>
@@ -697,14 +612,8 @@
     </div>
     <p class="card-desc">Protects systems, networks, and data. AI is creating more threats — not fewer — making this one of the safest long-term tech bets available.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€55,000–€80,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€130,000–€180,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€55,000–€80,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€130,000–€180,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> CompTIA Security+, CEH or equivalent — no degree required</span></div>
@@ -727,14 +636,8 @@
     </div>
     <p class="card-desc">Designs how digital products look, feel, and function. Portfolio matters far more than any degree. Figma is the tool to master.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€45,000–€65,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€110,000–€140,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€45,000–€65,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€110,000–€140,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — portfolio is everything. Master Figma</span></div>
@@ -757,14 +660,8 @@
     </div>
     <p class="card-desc">Manages cloud infrastructure (AWS, Azure, GCP) and deployment pipelines. Very high demand, very high ceiling. Technical background required.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€70,000–€90,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€150,000–€200,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€70,000–€90,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€150,000–€200,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> AWS / Azure / GCP certifications — no degree needed</span></div>
@@ -787,14 +684,8 @@
     </div>
     <p class="card-desc">You write — blogs, emails, ads, landing pages, scripts. Most accessible content role. ⚠️ Basic content writing is being heavily commoditised by AI. Specialise fast.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€25,000–€40,000/yr employed</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Specialist ceiling</span>
-        <span class="earnings-val ceiling">€80,000–€100,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€25,000–€40,000/yr employed</span></div>
+      <div class="earnings-row"><span class="earnings-label">Specialist ceiling</span><span class="earnings-val ceiling">€80,000–€100,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — writing samples and portfolio are the only credential</span></div>
@@ -817,14 +708,8 @@
     </div>
     <p class="card-desc">Manages paid campaigns on Google, Meta, LinkedIn, TikTok. Strategy, creative direction, and budget management remain deeply human despite platform automation.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€40,000–€55,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€90,000–€140,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€40,000–€55,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€90,000–€140,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> Meta Blueprint + Google Ads certifications — both free</span></div>
@@ -847,14 +732,8 @@
     </div>
     <p class="card-desc">Optimises websites and content to rank in search engines. AI is changing search fast — the safe layer is technical SEO and authority building, not content production.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€35,000–€50,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€80,000–€110,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€35,000–€50,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€80,000–€110,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — Google's free SEO resources are a real starting point</span></div>
@@ -863,6 +742,78 @@
     <div class="ratings">
       <div class="rating-item"><span class="rating-label">WFA Viability</span><span class="rating-stars">⭐⭐⭐⭐⭐</span></div>
       <div class="rating-item"><span class="rating-label">AI-Proof</span><span class="rating-stars">🛡️🛡️🛡️</span></div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC DESIGNER -->
+  <div class="card" data-category="design" data-timeline="medium" data-ai="3" data-entry="medium">
+    <div class="card-top">
+      <div>
+        <div class="card-category">Design & Video</div>
+        <div class="card-title">Graphic / Brand Designer</div>
+      </div>
+      <span class="entry-badge entry-medium">Medium entry</span>
+    </div>
+    <p class="card-desc">Creates visual assets for companies — logos, brand identities, social graphics, ad creatives, pitch decks. Portfolio-driven: your degree is irrelevant, your work is everything.</p>
+    <div class="earnings">
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€25,000–€45,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€70,000–€120,000+/yr freelance</span></div>
+    </div>
+    <div class="requirements">
+      <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — portfolio is everything. Master Figma and Canva first</span></div>
+      <div class="req-row"><span class="req-icon">💼</span><span><span class="req-label">Experience:</span> Build a portfolio of spec work or personal projects before pitching clients</span></div>
+    </div>
+    <div class="ratings">
+      <div class="rating-item"><span class="rating-label">WFA Viability</span><span class="rating-stars">⭐⭐⭐⭐⭐</span></div>
+      <div class="rating-item"><span class="rating-label">AI-Proof</span><span class="rating-stars">🛡️🛡️🛡️</span></div>
+    </div>
+  </div>
+
+  <!-- VIDEO EDITOR -->
+  <div class="card" data-category="design" data-timeline="medium" data-ai="3" data-entry="low">
+    <div class="card-top">
+      <div>
+        <div class="card-category">Design & Video</div>
+        <div class="card-title">Video Editor</div>
+      </div>
+      <span class="entry-badge entry-low">Low entry</span>
+    </div>
+    <p class="card-desc">Takes raw footage and turns it into polished content for YouTube channels, brands, course creators, and agencies. Every business is becoming a content business — demand is growing fast.</p>
+    <div class="earnings">
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€20,000–€40,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Freelance ceiling</span><span class="earnings-val ceiling">€5,000–€15,000/mo at scale</span></div>
+    </div>
+    <div class="requirements">
+      <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — output quality is the only credential. Learn Premiere Pro or DaVinci Resolve</span></div>
+      <div class="req-row"><span class="req-icon">💼</span><span><span class="req-label">Experience:</span> Very low — build a reel from your own projects and start pitching</span></div>
+    </div>
+    <div class="ratings">
+      <div class="rating-item"><span class="rating-label">WFA Viability</span><span class="rating-stars">⭐⭐⭐⭐⭐</span></div>
+      <div class="rating-item"><span class="rating-label">AI-Proof</span><span class="rating-stars">🛡️🛡️🛡️</span></div>
+    </div>
+  </div>
+
+  <!-- CLIPPER -->
+  <div class="card" data-category="design" data-timeline="fast" data-ai="2" data-entry="very-low">
+    <div class="card-top">
+      <div>
+        <div class="card-category">Design & Video</div>
+        <div class="card-title">Short-Form Video Clipper</div>
+      </div>
+      <span class="entry-badge entry-very-low">Very low entry</span>
+    </div>
+    <p class="card-desc">Cuts long-form content into high-performing clips for TikTok, Reels, and YouTube Shorts. One of the lowest barriers to entry of any paid creative role. Creators are desperate for reliable clippers. ⚠️ Auto-clipping AI is improving fast — specialise in hooks and virality, not just the technical cut.</p>
+    <div class="earnings">
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€500–€2,000/mo per client</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling (3–5 retainers)</span><span class="earnings-val ceiling">€3,000–€8,000/mo</span></div>
+    </div>
+    <div class="requirements">
+      <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None</span></div>
+      <div class="req-row"><span class="req-icon">💼</span><span><span class="req-label">Experience:</span> Very low — learn CapCut, study what performs, build a sample reel from public content</span></div>
+    </div>
+    <div class="ratings">
+      <div class="rating-item"><span class="rating-label">WFA Viability</span><span class="rating-stars">⭐⭐⭐⭐⭐</span></div>
+      <div class="rating-item"><span class="rating-label">AI-Proof</span><span class="rating-stars">🛡️🛡️</span></div>
     </div>
   </div>
 
@@ -877,14 +828,8 @@
     </div>
     <p class="card-desc">Admin and operational support — the most accessible remote role. ⚠️ Basic tasks being automated. The safe layer is judgment-based executive assistance. Specialise early.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€15,000–€28,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Specialist ceiling</span>
-        <span class="earnings-val ceiling">€45,000–€60,000/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€15,000–€28,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Specialist ceiling</span><span class="earnings-val ceiling">€45,000–€60,000/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None</span></div>
@@ -907,14 +852,8 @@
     </div>
     <p class="card-desc">Coordinates teams, timelines, and deliverables. Works in every industry. AI handles scheduling and task tracking — human judgment and stakeholder management are irreplaceable.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€55,000–€70,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Senior ceiling</span>
-        <span class="earnings-val ceiling">€100,000–€140,000+/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€55,000–€70,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Senior ceiling</span><span class="earnings-val ceiling">€100,000–€140,000+/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> Google PM Certificate or PMP — no degree required</span></div>
@@ -937,14 +876,8 @@
     </div>
     <p class="card-desc">Handles inbound customer queries via chat, email, or phone. ⚠️ Tier-1 support is being automated. This is a starting point — not a long-term destination as the role currently exists.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€28,000–€40,000/yr</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling (before pivoting)</span>
-        <span class="earnings-val ceiling">€50,000–€60,000/yr</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€28,000–€40,000/yr</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling (before pivoting)</span><span class="earnings-val ceiling">€50,000–€60,000/yr</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None</span></div>
@@ -967,14 +900,8 @@
     </div>
     <p class="card-desc">Teaching English to non-native speakers. Fully remote, flexible hours, high global demand. Not a high-ceiling career — but a reliable income starter with almost no barrier.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€12–€20/hour</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Experienced ceiling</span>
-        <span class="earnings-val ceiling">€25–€35/hour</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€12–€20/hour</span></div>
+      <div class="earnings-row"><span class="earnings-label">Experienced ceiling</span><span class="earnings-val ceiling">€25–€35/hour</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> TEFL or CELTA certificate — completable in weeks online. Some platforms require a degree</span></div>
@@ -997,14 +924,8 @@
     </div>
     <p class="card-desc">Sell your expertise 1:1 in a niche — business, sales, fitness, mindset, career, finance. Human accountability and lived experience are the product. AI cannot replicate a coach who has genuinely done the thing.</p>
     <div class="earnings">
-      <div class="earnings-row">
-        <span class="earnings-label">Starting range</span>
-        <span class="earnings-val">€1,500–€3,000/mo getting started</span>
-      </div>
-      <div class="earnings-row">
-        <span class="earnings-label">Ceiling</span>
-        <span class="earnings-val ceiling">€10,000–€30,000+/mo at scale</span>
-      </div>
+      <div class="earnings-row"><span class="earnings-label">Starting range</span><span class="earnings-val">€1,500–€3,000/mo getting started</span></div>
+      <div class="earnings-row"><span class="earnings-label">Ceiling</span><span class="earnings-val ceiling">€10,000–€30,000+/mo at scale</span></div>
     </div>
     <div class="requirements">
       <div class="req-row"><span class="req-icon">🎓</span><span><span class="req-label">Education:</span> None — your results and track record are the credential</span></div>
@@ -1031,8 +952,6 @@
 <script>
   const filters = { category: 'all', timeline: 'all', ai: 'all', entry: 'all' };
 
-  const entryOrder = ['very-low', 'low', 'medium', 'high'];
-
   function setFilter(type, value, btn) {
     filters[type] = value;
     const group = document.getElementById(type + '-filters');
@@ -1058,18 +977,11 @@
   function applyFilters() {
     const cards = document.querySelectorAll('.card[data-category]');
     let visible = 0;
-
     cards.forEach(card => {
-      const cat = card.dataset.category;
-      const timeline = card.dataset.timeline;
-      const ai = parseInt(card.dataset.ai);
-      const entry = card.dataset.entry;
-
-      const catOk = filters.category === 'all' || cat === filters.category;
-      const timelineOk = filters.timeline === 'all' || timeline === filters.timeline;
-      const aiOk = filters.ai === 'all' || ai >= parseInt(filters.ai);
-      const entryOk = filters.entry === 'all' || entry === filters.entry;
-
+      const catOk = filters.category === 'all' || card.dataset.category === filters.category;
+      const timelineOk = filters.timeline === 'all' || card.dataset.timeline === filters.timeline;
+      const aiOk = filters.ai === 'all' || parseInt(card.dataset.ai) >= parseInt(filters.ai);
+      const entryOk = filters.entry === 'all' || card.dataset.entry === filters.entry;
       if (catOk && timelineOk && aiOk && entryOk) {
         card.classList.remove('hidden');
         visible++;
@@ -1077,7 +989,6 @@
         card.classList.add('hidden');
       }
     });
-
     document.getElementById('count').textContent = visible;
     document.getElementById('no-results').style.display = visible === 0 ? 'block' : 'none';
   }
