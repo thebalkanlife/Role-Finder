@@ -7,55 +7,51 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
-
 body {
   background: #1C1610;
   color: #F5EDE0;
   font-family: 'EB Garamond', Georgia, serif;
   min-height: 100vh;
   line-height: 1.6;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 /* Header */
 .header {
   text-align: center;
-  padding: 48px 24px 32px;
+  padding: 48px 5% 32px;
   border-bottom: 2px solid #C4A882;
-  max-width: 1100px;
-  margin: 0 auto;
+  width: 100%;
 }
 .header h1 {
   font-family: 'Cinzel', serif;
-  font-size: 28px;
+  font-size: 32px;
   color: #F5EDE0;
   letter-spacing: 0.15em;
   margin-bottom: 8px;
 }
 .header p {
-  font-size: 16px;
+  font-size: 17px;
   color: rgba(196,168,130,0.6);
   font-style: italic;
-  max-width: 700px;
+  max-width: 800px;
   margin: 0 auto;
 }
 
 /* Filters */
 .filters {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 28px 24px 20px;
+  padding: 28px 5% 20px;
+  width: 100%;
 }
 .filter-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  gap: 24px;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 28px;
   align-items: start;
 }
-.filter-group {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
+.filter-group { display: flex; flex-direction: column; gap: 8px; }
 .filter-label {
   font-family: 'Cinzel', serif;
   font-size: 11px;
@@ -64,14 +60,10 @@ body {
   text-transform: uppercase;
   margin-bottom: 4px;
 }
-.filter-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
+.filter-options { display: flex; flex-wrap: wrap; gap: 6px; }
 .filter-btn {
   font-family: 'EB Garamond', serif;
-  font-size: 13px;
+  font-size: 14px;
   padding: 6px 14px;
   border: 1px solid rgba(196,168,130,0.25);
   border-radius: 20px;
@@ -81,10 +73,7 @@ body {
   transition: all 0.2s;
   white-space: nowrap;
 }
-.filter-btn:hover {
-  border-color: #C4A882;
-  color: #F5EDE0;
-}
+.filter-btn:hover { border-color: #C4A882; color: #F5EDE0; }
 .filter-btn.active {
   background: rgba(196,168,130,0.15);
   border-color: #C4A882;
@@ -95,9 +84,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 24px 16px;
+  padding: 0 5% 16px;
+  width: 100%;
 }
 .role-count {
   font-family: 'Cinzel', serif;
@@ -117,70 +105,73 @@ body {
   cursor: pointer;
   transition: all 0.2s;
 }
-.reset-btn:hover {
-  border-color: #C4622A;
-  background: rgba(196,98,42,0.1);
-}
+.reset-btn:hover { border-color: #C4622A; background: rgba(196,98,42,0.1); }
 
-/* Divider */
 .divider {
-  max-width: 1100px;
-  margin: 0 auto;
   height: 1px;
   background: linear-gradient(90deg, transparent, #C4A882, transparent);
+  margin: 0 5%;
 }
 
 /* Role Cards */
 .roles-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+  padding: 24px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
 }
 .role-card {
   background: #2A2018;
   border: 1px solid rgba(196,168,130,0.15);
   border-radius: 8px;
-  padding: 20px 24px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 16px;
-  align-items: center;
+  padding: 24px 28px;
   transition: all 0.2s;
+  cursor: pointer;
 }
 .role-card:hover {
   border-color: rgba(196,168,130,0.35);
   background: #332B20;
 }
+.role-card.expanded {
+  grid-column: 1 / -1;
+  background: #332B20;
+  border-color: #C4A882;
+}
+
+/* Card header */
+.role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
 .role-info h3 {
   font-family: 'Cinzel', serif;
-  font-size: 16px;
+  font-size: 17px;
   color: #F5EDE0;
   letter-spacing: 0.08em;
-  margin-bottom: 4px;
 }
 .role-category {
-  font-size: 12px;
+  font-size: 13px;
   color: rgba(196,168,130,0.5);
   font-style: italic;
   margin-bottom: 8px;
 }
 .role-desc {
-  font-size: 14px;
+  font-size: 15px;
   color: rgba(245,237,224,0.7);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   line-height: 1.5;
 }
 .role-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
   align-items: center;
 }
 .meta-tag {
-  font-size: 12px;
+  font-size: 13px;
   padding: 3px 10px;
   border-radius: 12px;
   white-space: nowrap;
@@ -190,39 +181,70 @@ body {
   border: 1px solid rgba(30,122,140,0.3);
   color: #3AADC4;
 }
-.meta-entry {
-  border: 1px solid rgba(196,168,130,0.25);
-  color: rgba(245,237,224,0.6);
-}
-.meta-wfa {
-  border: 1px solid rgba(92,122,62,0.3);
-  color: #8AAD6A;
-}
-.role-badges {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 6px;
-}
-.ai-badge {
-  font-size: 14px;
-  letter-spacing: 2px;
-}
+.meta-entry { border: 1px solid rgba(196,168,130,0.25); color: rgba(245,237,224,0.6); }
+.meta-wfa { border: 1px solid rgba(92,122,62,0.3); color: #8AAD6A; }
+.meta-ai { border: 1px solid rgba(196,98,42,0.3); color: #E08050; }
+.ai-badge { font-size: 14px; letter-spacing: 2px; }
 .entry-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  display: inline-block;
-  margin-right: 4px;
-  vertical-align: middle;
+  width: 10px; height: 10px; border-radius: 50%;
+  display: inline-block; margin-right: 4px; vertical-align: middle;
 }
 .dot-green { background: #4CAF50; }
 .dot-yellow { background: #FFC107; }
 .dot-orange { background: #FF9800; }
 .dot-red { background: #f44336; }
 
-/* Empty state */
+/* Expanded detail */
+.role-detail {
+  display: none;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(196,168,130,0.15);
+}
+.role-card.expanded .role-detail { display: block; }
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.detail-section { margin-bottom: 12px; }
+.detail-label {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #C4A882;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.detail-value {
+  font-size: 15px;
+  color: rgba(245,237,224,0.8);
+  line-height: 1.5;
+}
+.detail-value.highlight {
+  color: #3AADC4;
+  font-weight: 600;
+}
+.path-forward {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: rgba(30,122,140,0.08);
+  border: 1px solid rgba(30,122,140,0.2);
+  border-radius: 6px;
+  font-size: 14px;
+  color: rgba(245,237,224,0.7);
+}
+.path-forward strong { color: #3AADC4; }
+.click-hint {
+  font-size: 12px;
+  color: rgba(196,168,130,0.3);
+  font-style: italic;
+  text-align: right;
+  margin-top: 4px;
+}
+
 .no-results {
+  grid-column: 1 / -1;
   text-align: center;
   padding: 60px 24px;
   color: rgba(196,168,130,0.4);
@@ -230,13 +252,11 @@ body {
   font-size: 16px;
 }
 
-/* Footer */
 .footer {
   text-align: center;
-  padding: 32px 24px;
+  padding: 32px 5%;
   border-top: 1px solid rgba(196,168,130,0.15);
-  max-width: 1100px;
-  margin: 0 auto;
+  width: 100%;
 }
 .footer p {
   font-family: 'Cinzel', serif;
@@ -245,25 +265,19 @@ body {
   letter-spacing: 0.1em;
 }
 
-/* Responsive */
+@media (max-width: 1024px) {
+  .roles-container { grid-template-columns: 1fr; }
+  .role-card.expanded { grid-column: 1; }
+  .detail-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 768px) {
-  .filter-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  .role-card {
-    grid-template-columns: 1fr;
-  }
-  .role-badges {
-    flex-direction: row;
-    align-items: center;
-  }
-  .header h1 { font-size: 22px; }
+  .filter-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .filters, .reset-bar, .roles-container, .divider { padding-left: 20px; padding-right: 20px; margin-left: 0; margin-right: 0; }
+  .header { padding: 32px 20px 24px; }
+  .header h1 { font-size: 24px; }
 }
 @media (max-width: 480px) {
-  .filter-grid {
-    grid-template-columns: 1fr;
-  }
+  .filter-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -271,14 +285,14 @@ body {
 
 <div class="header">
   <h1>Remote Role Finder</h1>
-  <p>Filter by category, timeline, AI resilience, and entry level to find the remote roles that match where you are right now.</p>
+  <p>Filter by category, timeline, AI resilience, and entry level to find the remote roles that match where you are right now. Click any role to expand full details.</p>
 </div>
 
 <div class="filters">
   <div class="filter-grid">
     <div class="filter-group">
       <div class="filter-label">Category</div>
-      <div class="filter-options" id="catFilters">
+      <div class="filter-options">
         <button class="filter-btn active" data-filter="cat" data-value="all">All</button>
         <button class="filter-btn" data-filter="cat" data-value="sales">💰 Sales</button>
         <button class="filter-btn" data-filter="cat" data-value="cs">🤝 Customer Success</button>
@@ -291,30 +305,27 @@ body {
         <button class="filter-btn" data-filter="cat" data-value="education">📚 Education</button>
       </div>
     </div>
-
     <div class="filter-group">
       <div class="filter-label">Timeline</div>
-      <div class="filter-options" id="timeFilters">
+      <div class="filter-options">
         <button class="filter-btn active" data-filter="time" data-value="all">All</button>
         <button class="filter-btn" data-filter="time" data-value="0-3">⚡ 0–3 months</button>
         <button class="filter-btn" data-filter="time" data-value="3-12">📈 3–12 months</button>
         <button class="filter-btn" data-filter="time" data-value="12+">🏆 12 months+</button>
       </div>
     </div>
-
     <div class="filter-group">
       <div class="filter-label">AI-Proof</div>
-      <div class="filter-options" id="aiFilters">
+      <div class="filter-options">
         <button class="filter-btn active" data-filter="ai" data-value="all">All</button>
         <button class="filter-btn" data-filter="ai" data-value="5">🛡️🛡️🛡️🛡️🛡️</button>
         <button class="filter-btn" data-filter="ai" data-value="4">🛡️🛡️🛡️🛡️+</button>
         <button class="filter-btn" data-filter="ai" data-value="3">🛡️🛡️🛡️+</button>
       </div>
     </div>
-
     <div class="filter-group">
       <div class="filter-label">Entry Level</div>
-      <div class="filter-options" id="entryFilters">
+      <div class="filter-options">
         <button class="filter-btn active" data-filter="entry" data-value="all">All</button>
         <button class="filter-btn" data-filter="entry" data-value="vlow"><span class="entry-dot dot-green"></span>Start today</button>
         <button class="filter-btn" data-filter="entry" data-value="low"><span class="entry-dot dot-yellow"></span>Low barrier</button>
@@ -329,7 +340,6 @@ body {
   <span class="role-count" id="roleCount">30 roles found</span>
   <button class="reset-btn" onclick="resetFilters()">Reset</button>
 </div>
-
 <div class="divider"></div>
 
 <div class="roles-container" id="rolesContainer"></div>
@@ -341,55 +351,317 @@ body {
 <script>
 const roles = [
   // SALES
-  { name:"Appointment Setter", cat:"sales", catLabel:"Sales", desc:"Warm up leads, qualify them, book calls for closers. High volume, direct stepping stone into closing.", income:"€1,500–6,000/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5 },
-  { name:"SDR / BDR", cat:"sales", catLabel:"Sales", desc:"Corporate prospecting. Cold call, cold email, book meetings for Account Executives.", income:"€40,000–100,000 OTE", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4 },
-  { name:"Remote Closer", cat:"sales", catLabel:"Sales", desc:"Receive warm leads, close them into high-ticket programmes or services. Commission-heavy.", income:"€2,000–20,000+/mo", entry:"med", entryLabel:"Medium", time:"3-12", ai:5, wfa:5 },
-  { name:"Account Executive", cat:"sales", catLabel:"Sales", desc:"Own a revenue number, run demos, negotiate, sign contracts. Most lucrative structured sales role.", income:"€50,000–250,000+ OTE", entry:"high", entryLabel:"Experienced", time:"3-12", ai:4, wfa:4 },
+  { name:"Appointment Setter", cat:"sales", catLabel:"Sales", desc:"Warm up leads, qualify them, book calls for closers. High volume, direct stepping stone into closing.",
+    income:"€1,500–6,000/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5,
+    education:"None required. Communication skills and consistency are the bar.",
+    experience:"Entry-level friendly. If you can write clearly, handle objections on text or DM, and stay consistent, you can learn on the job.",
+    aiDetail:"AI can assist with outreach volume but genuine human conversation and qualification remains human. Safe for now.",
+    wfaDetail:"Fully remote and location independent. Most work happens via DMs, email, or CRM tools.",
+    tools:"Close, GoHighLevel, Calendly, Slack, Instagram DMs",
+    path:"Remote Closer → Account Executive → Sales Leadership",
+    findAt:"High-ticket coaching companies, agencies, online education businesses. Check job boards, Twitter/X, and Skool communities." },
+
+  { name:"SDR / BDR", cat:"sales", catLabel:"Sales", desc:"Corporate prospecting. Cold call, cold email, book meetings for Account Executives.",
+    income:"€40,000–100,000 OTE", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4,
+    education:"No degree required. A clean LinkedIn profile and demonstrable communication skills matter more.",
+    experience:"Low. Most entry-level SDR roles hire with no prior sales experience. Coachability and resilience matter more than a CV.",
+    aiDetail:"AI is already writing cold emails and handling basic outreach. Human value is in live conversation and relationship-building.",
+    wfaDetail:"Majority remote-first. Some require overlap with US/EU time zones.",
+    tools:"Salesforce, HubSpot, Outreach, LinkedIn Sales Navigator, Zoom",
+    path:"Account Executive → Sales Manager → VP Sales",
+    findAt:"LinkedIn, AngelList, WeWorkRemotely, company career pages. SaaS companies are the biggest hirers." },
+
+  { name:"Remote Closer", cat:"sales", catLabel:"Sales", desc:"Receive warm leads, close them into high-ticket programmes or services. Commission-heavy.",
+    income:"€2,000–20,000+/mo", entry:"med", entryLabel:"Medium", time:"3-12", ai:5, wfa:5,
+    education:"None. Sales training courses exist but no formal qualification required or expected.",
+    experience:"Some prior sales or customer-facing experience helps. Expect to get reps in a setting role first.",
+    aiDetail:"Live trust, objection handling, and emotional intelligence under pressure. AI cannot replicate this.",
+    wfaDetail:"Fully async-compatible. A phone, a CRM, and reliable internet is all you need.",
+    tools:"Close, GoHighLevel, Zoom, Calendly, Slack",
+    path:"Senior Closer → Sales Director → Own offer",
+    findAt:"Twitter/X sales community, Skool groups, direct outreach to coaches and agency owners." },
+
+  { name:"Account Executive", cat:"sales", catLabel:"Sales", desc:"Own a revenue number, run demos, negotiate, sign contracts. Most lucrative structured sales role.",
+    income:"€50,000–250,000+ OTE", entry:"high", entryLabel:"Experienced", time:"3-12", ai:4, wfa:4,
+    education:"No degree required. Track record and quota attainment speak louder than anything.",
+    experience:"Not entry-level. Most AE roles expect 1-2 years of SDR/BDR or equivalent closing experience first.",
+    aiDetail:"Complex negotiation, trust-building, and multi-stakeholder deals are deeply human.",
+    wfaDetail:"Widely remote. Enterprise AEs occasionally need to travel but day-to-day is remote.",
+    tools:"Salesforce, HubSpot, Gong, LinkedIn, Zoom, Google Workspace",
+    path:"Senior AE → Sales Director → VP Sales → CRO",
+    findAt:"LinkedIn, RepVue, Glassdoor, company career pages. Target SaaS and tech companies." },
 
   // CUSTOMER SUCCESS
-  { name:"Customer Success Manager", cat:"cs", catLabel:"Customer Success", desc:"Onboard clients, run check-ins, monitor usage, reduce churn. The core SaaS retention role.", income:"€45,000–140,000+", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5 },
-  { name:"Account Manager", cat:"cs", catLabel:"Customer Success", desc:"Like CSM but more commercial. Own renewals and upsells. Between CS and sales.", income:"€45,000–130,000+ OTE", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:4 },
+  { name:"Customer Success Manager", cat:"cs", catLabel:"Customer Success", desc:"Onboard clients, run check-ins, monitor usage, reduce churn. The core SaaS retention role.",
+    income:"€45,000–140,000+", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5,
+    education:"No specific degree required. Product knowledge and empathy matter more than credentials.",
+    experience:"Low-medium. Entry-level CSM roles exist. Prior customer service or account management experience helps significantly.",
+    aiDetail:"Relationship-driven, judgment-heavy, deeply human. AI handles reporting and data, not the trust layer.",
+    wfaDetail:"One of the most WFA-compatible professional roles. Async-friendly, tools-based, globally hireable.",
+    tools:"Gainsight, ChurnZero, HubSpot, Salesforce, Slack, Zoom, Notion",
+    path:"Senior CSM → CS Director → VP Customer Success → CCO",
+    findAt:"LinkedIn, WeWorkRemotely, BuiltIn, SaaS company career pages." },
+
+  { name:"Account Manager", cat:"cs", catLabel:"Customer Success", desc:"Like CSM but more commercial. Own renewals and upsells. Between CS and sales.",
+    income:"€45,000–130,000+ OTE", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:4,
+    education:"None required. Results and client retention metrics are the credential.",
+    experience:"Medium. Prior customer-facing or sales experience expected.",
+    aiDetail:"Relationships and negotiation are the core. AI assists with data but can't replace the human layer.",
+    wfaDetail:"Mostly remote. Some travel for key account meetings at senior levels.",
+    tools:"Salesforce, HubSpot, Zoom, Slack, Google Workspace",
+    path:"Senior AM → CS Director → VP Customer Success",
+    findAt:"LinkedIn, Glassdoor, company career pages." },
 
   // MARKETING
-  { name:"Social Media Manager", cat:"marketing", catLabel:"Marketing", desc:"Create, schedule, manage content across platforms.", income:"€28,000–80,000", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:2, wfa:5 },
-  { name:"Copywriter / Content Writer", cat:"marketing", catLabel:"Marketing", desc:"Blog posts, emails, landing pages, ad scripts, social content.", income:"€25,000–100,000+", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:2, wfa:5 },
-  { name:"Email Marketing Manager", cat:"marketing", catLabel:"Marketing", desc:"Email strategy, automation flows, campaign performance.", income:"€40,000–110,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5 },
-  { name:"SEO Specialist", cat:"marketing", catLabel:"Marketing", desc:"Optimise websites and content to rank on Google.", income:"€35,000–110,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5 },
-  { name:"Paid Ads Manager", cat:"marketing", catLabel:"Marketing", desc:"Manage paid campaigns on Google, Meta, LinkedIn, TikTok.", income:"€40,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:5 },
+  { name:"Social Media Manager", cat:"marketing", catLabel:"Marketing", desc:"Create, schedule, manage content across platforms.",
+    income:"€28,000–80,000", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:2, wfa:5,
+    education:"None. Understanding what makes content perform organically matters more than any qualification.",
+    experience:"Low. If you understand what makes content perform organically, you can learn the tools quickly.",
+    aiDetail:"Content creation is being rapidly AI-assisted. The safe layer is community management, brand voice, and creative strategy.",
+    wfaDetail:"Fully remote. Content can be created and scheduled from anywhere.",
+    tools:"Meta Business Suite, Later, Canva, CapCut, Google Analytics",
+    path:"Senior SMM → Content Director → Head of Marketing",
+    findAt:"LinkedIn, WeWorkRemotely, Contra, direct outreach to brands and agencies." },
+
+  { name:"Copywriter / Content Writer", cat:"marketing", catLabel:"Marketing", desc:"Blog posts, emails, landing pages, ad scripts, social content.",
+    income:"€25,000–100,000+", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:2, wfa:5,
+    education:"None. Writing samples and a portfolio are the only credential that matters.",
+    experience:"Low. Entry-level friendly. Start with spec work or low-paid early clients to build a portfolio.",
+    aiDetail:"Basic content writing is being heavily commoditised by AI. The safe layer is strategic copy, brand voice, persuasion, and creative ideation. Specialize fast.",
+    wfaDetail:"Fully async. Write from anywhere.",
+    tools:"Google Docs, Notion, Grammarly, WordPress, SEO tools",
+    path:"Senior Writer → Content Lead → Content Director → Freelance specialist",
+    findAt:"Contently, ProBlogger, LinkedIn, Upwork (for starting), direct outreach to agencies." },
+
+  { name:"Email Marketing Manager", cat:"marketing", catLabel:"Marketing", desc:"Email strategy, automation flows, campaign performance.",
+    income:"€40,000–110,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5,
+    education:"None. Platform proficiency (Klaviyo, ActiveCampaign, HubSpot) matters more than any qualification.",
+    experience:"Low-medium. Build flows for a small brand or your own project to demonstrate competency.",
+    aiDetail:"AI writes decent emails. The safe layer is strategy, segmentation, and testing.",
+    wfaDetail:"Fully async and remote.",
+    tools:"Klaviyo, ActiveCampaign, HubSpot, Mailchimp, Google Analytics",
+    path:"Senior Email Marketer → Marketing Manager → Head of Marketing",
+    findAt:"LinkedIn, WeWorkRemotely, ecommerce brands, SaaS companies." },
+
+  { name:"SEO Specialist", cat:"marketing", catLabel:"Marketing", desc:"Optimise websites and content to rank on Google.",
+    income:"€35,000–110,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5,
+    education:"No degree needed. Google's SEO fundamentals are free and a real starting point.",
+    experience:"Low-medium. Build a test site, rank it for something, and you have proof of concept.",
+    aiDetail:"Basic keyword content is dead. The safe layer is technical SEO, authority building, and strategic content architecture.",
+    wfaDetail:"Fully remote, fully async, globally hireable.",
+    tools:"Ahrefs, SEMrush, Google Search Console, Google Analytics, Screaming Frog",
+    path:"Senior SEO → SEO Director → Head of Growth → Consultant",
+    findAt:"LinkedIn, SEO-specific job boards, agency career pages, Upwork." },
+
+  { name:"Paid Ads Manager", cat:"marketing", catLabel:"Marketing", desc:"Manage paid campaigns on Google, Meta, LinkedIn, TikTok.",
+    income:"€40,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:5,
+    education:"Meta Blueprint and Google Ads certifications are free and recognised.",
+    experience:"Medium. Manage a small budget on your own project first. Results are the only proof that matters.",
+    aiDetail:"Platforms automate bidding and targeting, but strategy, budget allocation, and creative direction remain human.",
+    wfaDetail:"Fully remote.",
+    tools:"Meta Ads Manager, Google Ads, TikTok Ads, Google Analytics, Supermetrics",
+    path:"Senior PPC → Performance Marketing Lead → Head of Growth",
+    findAt:"LinkedIn, agency career pages, WeWorkRemotely, direct outreach to DTC brands." },
 
   // CREATIVE
-  { name:"Video Editor", cat:"creative", catLabel:"Creative", desc:"Edit for YouTubers, agencies, content creators, brands. Learn on CapCut or DaVinci Resolve (both free).", income:"€1,500–8,000+/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:5 },
-  { name:"UX / UI Designer", cat:"creative", catLabel:"Creative", desc:"Design how digital products look, feel, and function. Figma is the primary tool.", income:"€45,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5 },
+  { name:"Video Editor", cat:"creative", catLabel:"Creative", desc:"Edit for YouTubers, agencies, content creators, brands. Massive demand driven by the creator economy.",
+    income:"€1,500–8,000+/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:5,
+    education:"None. A portfolio of edited videos is the only credential. Learn on CapCut (free), DaVinci Resolve (free), or Premiere Pro.",
+    experience:"Low. Edit 5-10 videos for free or cheap to build a portfolio. Offer to edit for small YouTubers in exchange for testimonials.",
+    aiDetail:"AI is handling basic cuts and subtitles. The safe layer is storytelling, pacing, creative judgment, and brand-specific editing style.",
+    wfaDetail:"Fully async. Receive footage, edit, deliver. Work from anywhere.",
+    tools:"CapCut, DaVinci Resolve, Premiere Pro, After Effects, Frame.io",
+    path:"Senior Editor → Creative Director → Own production company",
+    findAt:"Twitter/X, YouTube creator communities, Upwork, Fiverr (to start), direct outreach to YouTubers." },
+
+  { name:"UX / UI Designer", cat:"creative", catLabel:"Creative", desc:"Design how digital products look, feel, and function. Figma is the primary tool.",
+    income:"€45,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5,
+    education:"No degree required. Portfolio is everything. Figma is the primary tool to master.",
+    experience:"Medium. A strong portfolio of designed products (even self-initiated projects) is what gets you hired.",
+    aiDetail:"AI generates UI variations rapidly. The safe layer is user research, empathy, and design strategy.",
+    wfaDetail:"Fully async and remote-first.",
+    tools:"Figma, Adobe XD, Sketch, Maze, Hotjar",
+    path:"Senior Designer → Design Lead → Head of Design → Freelance specialist",
+    findAt:"Dribbble, Behance, LinkedIn, AngelList, company career pages." },
 
   // OPERATIONS
-  { name:"Virtual Assistant", cat:"ops", catLabel:"Operations", desc:"Inbox management, scheduling, research, data entry. The most accessible remote role that exists.", income:"€15,000–60,000/yr", entry:"vlow", entryLabel:"Start today", time:"0-3", ai:2, wfa:5 },
-  { name:"Community Manager", cat:"ops", catLabel:"Operations", desc:"Manage Discord, Skool, Facebook groups, Slack workspaces. Engagement, moderation, onboarding.", income:"€1,500–6,000+/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5 },
-  { name:"E-commerce Manager", cat:"ops", catLabel:"Operations", desc:"Manage Shopify stores, product listings, inventory, customer queries.", income:"€2,000–7,000/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:5 },
-  { name:"Bookkeeper", cat:"ops", catLabel:"Operations", desc:"Remote bookkeeping using QuickBooks, Xero, or FreshBooks.", income:"€1,500–6,000/mo", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5 },
-  { name:"Project Manager", cat:"ops", catLabel:"Operations", desc:"Coordinate teams, timelines, deliverables across functions.", income:"€55,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:4 },
-  { name:"Operations Manager", cat:"ops", catLabel:"Operations", desc:"Own systems, processes, team efficiency. Manage how the business runs.", income:"€55,000–150,000+", entry:"high", entryLabel:"Experienced", time:"3-12", ai:4, wfa:4 },
+  { name:"Virtual Assistant", cat:"ops", catLabel:"Operations", desc:"Inbox management, scheduling, research, data entry. The most accessible remote role that exists.",
+    income:"€15,000–60,000/yr", entry:"vlow", entryLabel:"Start today", time:"0-3", ai:2, wfa:5,
+    education:"None. Organisational skills and reliability are the bar.",
+    experience:"Very low. If you can manage a calendar, write an email, and follow instructions, you can start.",
+    aiDetail:"Basic VA tasks are being automated. The safe layer is judgment-based, complex, relationship-driven executive assistance. Specialize early.",
+    wfaDetail:"Fully remote by definition.",
+    tools:"Google Workspace, Calendly, Slack, Notion, Canva",
+    path:"Executive Assistant → Operations Manager → Chief of Staff",
+    findAt:"Belay, Time Etc, Upwork, OnlineJobs.ph, direct outreach to entrepreneurs." },
+
+  { name:"Community Manager", cat:"ops", catLabel:"Operations", desc:"Manage Discord, Skool, Facebook groups, Slack workspaces. Engagement, moderation, onboarding.",
+    income:"€1,500–6,000+/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:4, wfa:5,
+    education:"None. Being genuinely good at engaging with people online is the skill.",
+    experience:"Low. If you've ever moderated a group, welcomed members, or organised an online event, you have relevant experience.",
+    aiDetail:"Community is built on human connection, trust, and personality. AI can assist with moderation but cannot replace genuine community leadership.",
+    wfaDetail:"Fully remote, fully async.",
+    tools:"Skool, Discord, Slack, Facebook Groups, Notion, Loom",
+    path:"Senior Community Manager → Head of Community → VP Community",
+    findAt:"Skool communities, Twitter/X, LinkedIn, creator and coaching businesses." },
+
+  { name:"E-commerce Manager", cat:"ops", catLabel:"Operations", desc:"Manage Shopify stores, product listings, inventory, customer queries. Every DTC brand needs this.",
+    income:"€2,000–7,000/mo", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:5,
+    education:"None. Shopify is learnable in a weekend. Understanding the e-commerce customer journey matters more than any certification.",
+    experience:"Low. Set up a test Shopify store to learn the interface. Offer to manage a small store for cheap to build experience.",
+    aiDetail:"AI handles product descriptions and basic customer queries. The safe layer is strategy, supplier relationships, and brand-building.",
+    wfaDetail:"Fully remote.",
+    tools:"Shopify, WooCommerce, Google Analytics, Klaviyo, Canva",
+    path:"Senior E-com Manager → Head of E-commerce → Own brand",
+    findAt:"LinkedIn, Shopify job board, DTC brand career pages, Twitter/X." },
+
+  { name:"Bookkeeper", cat:"ops", catLabel:"Operations", desc:"Remote bookkeeping using QuickBooks, Xero, or FreshBooks. Consistent demand from small businesses.",
+    income:"€1,500–6,000/mo", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:5,
+    education:"No degree required. QuickBooks or Xero certification (both online, both affordable) is enough to start.",
+    experience:"Low-medium. Learnable in weeks. Accuracy and reliability matter more than experience.",
+    aiDetail:"AI is automating data entry and categorisation. The safe layer is judgment calls, client relationships, and financial oversight.",
+    wfaDetail:"Fully remote, fully async.",
+    tools:"QuickBooks, Xero, FreshBooks, Google Sheets, Dext",
+    path:"Senior Bookkeeper → Financial Controller → CFO (small companies)",
+    findAt:"Upwork, Belay, LinkedIn, direct outreach to small businesses and agencies." },
+
+  { name:"Project Manager", cat:"ops", catLabel:"Operations", desc:"Coordinate teams, timelines, deliverables across functions.",
+    income:"€55,000–140,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:4, wfa:4,
+    education:"PMP certification or Google's Project Management Certificate are the most recognised entry credentials.",
+    experience:"Medium. Some prior team coordination or operations experience expected.",
+    aiDetail:"AI handles scheduling and task tracking. Human judgment, stakeholder management, and navigating ambiguity are irreplaceable.",
+    wfaDetail:"Majority remote. Some roles require occasional on-site presence.",
+    tools:"Asana, Monday, Jira, Notion, Slack, Google Workspace",
+    path:"Senior PM → Program Manager → Director of Operations → VP Ops",
+    findAt:"LinkedIn, WeWorkRemotely, company career pages." },
+
+  { name:"Operations Manager", cat:"ops", catLabel:"Operations", desc:"Own systems, processes, team efficiency. Manage how the business runs.",
+    income:"€55,000–150,000+", entry:"high", entryLabel:"Experienced", time:"3-12", ai:4, wfa:4,
+    education:"No specific degree required. Results and systems thinking matter.",
+    experience:"Medium-high. Prior ops or management experience usually expected.",
+    aiDetail:"Systems thinking, leadership, and organisational design are deeply human.",
+    wfaDetail:"Widely remote, especially in distributed companies.",
+    tools:"Notion, Asana, Slack, Google Workspace, Loom, process documentation tools",
+    path:"Director of Operations → VP Operations → COO",
+    findAt:"LinkedIn, AngelList, company career pages." },
 
   // SPECIALIST
-  { name:"Translator / Interpreter", cat:"specialist", catLabel:"Specialist", desc:"2+ languages = immediate remote income. Serbian/Croatian + English is a sellable combination.", income:"€15–60/hr", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4 },
-  { name:"Recruiter / Talent Sourcer", cat:"specialist", catLabel:"Specialist", desc:"Find candidates for companies. Mostly LinkedIn-based. Sales-adjacent skills transfer directly.", income:"€35,000–120,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:4 },
+  { name:"Translator / Interpreter", cat:"specialist", catLabel:"Specialist", desc:"2+ languages = immediate remote income. Serbian/Croatian + English is a sellable combination.",
+    income:"€15–60/hr", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4,
+    education:"None formally. ATA, CIOL, or equivalent certification helps for premium clients but isn't mandatory to start.",
+    experience:"Low. Fluency is the baseline. Build a portfolio by translating sample documents.",
+    aiDetail:"AI translation is improving fast. The safe layer is nuance, cultural context, and specialist terminology. Legal and medical translation remains human-dependent.",
+    wfaDetail:"Mostly remote. Interpretation sometimes requires specific hours or timezone availability.",
+    tools:"SDL Trados, MemoQ, Google Workspace, Zoom (for interpretation)",
+    path:"Specialist Translator (legal/medical/technical) → Translation Agency Owner",
+    findAt:"ProZ, TranslatorsCafe, Upwork, direct outreach to legal firms and medical providers." },
+
+  { name:"Recruiter / Talent Sourcer", cat:"specialist", catLabel:"Specialist", desc:"Find candidates for companies. Mostly LinkedIn-based. Sales-adjacent skills transfer directly.",
+    income:"€35,000–120,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:4,
+    education:"None. LinkedIn proficiency and communication skills are the requirements.",
+    experience:"Medium. Understanding how to evaluate candidates and sell opportunities requires some professional maturity.",
+    aiDetail:"AI handles sourcing and screening. The safe layer is relationship-building, candidate assessment, and closing offers.",
+    wfaDetail:"Widely remote. Some agency roles prefer office presence but most are remote-first.",
+    tools:"LinkedIn Recruiter, Greenhouse, Lever, Ashby, Slack, Zoom",
+    path:"Senior Recruiter → Talent Lead → Head of People → VP People",
+    findAt:"LinkedIn, recruitingbrainfood.com, company career pages." },
 
   // TECH
-  { name:"Web Developer", cat:"tech", catLabel:"Tech", desc:"Build and maintain websites. More accessible than full software engineering.", income:"€35,000–120,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:2, wfa:5 },
-  { name:"Data Analyst", cat:"tech", catLabel:"Tech", desc:"Turn raw data into insights using SQL, Excel, Python, Tableau.", income:"€45,000–130,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:4 },
-  { name:"Software Developer", cat:"tech", catLabel:"Tech", desc:"Build digital products. Frontend, backend, or full-stack. Most in-demand tech role globally.", income:"€50,000–200,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:3, wfa:5 },
-  { name:"Cybersecurity Analyst", cat:"tech", catLabel:"Tech", desc:"Protect systems and data from threats. Fastest-growing tech field.", income:"€55,000–180,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:5, wfa:3 },
-  { name:"Cloud Engineer / DevOps", cat:"tech", catLabel:"Tech", desc:"Manage cloud infrastructure (AWS, Azure, GCP). Very high demand and pay.", income:"€70,000–200,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:4, wfa:5 },
+  { name:"Web Developer", cat:"tech", catLabel:"Tech", desc:"Build and maintain websites. More accessible than full software engineering.",
+    income:"€35,000–120,000", entry:"med", entryLabel:"Medium", time:"3-12", ai:2, wfa:5,
+    education:"None. A portfolio of live sites is the credential.",
+    experience:"Medium. HTML, CSS, and JavaScript learnable in 6-12 months of dedicated study.",
+    aiDetail:"Basic web dev is heavily AI-assisted. Builders like Webflow, Framer, and AI tools are replacing standard template work. Specialize or the ceiling drops fast.",
+    wfaDetail:"Fully remote and widely freelanceable.",
+    tools:"VS Code, GitHub, React/Next.js, Tailwind, Vercel, Figma",
+    path:"Senior Developer → Tech Lead → CTO (startups) → Freelance specialist",
+    findAt:"GitHub Jobs, LinkedIn, AngelList, WeWorkRemotely, Toptal." },
+
+  { name:"Data Analyst", cat:"tech", catLabel:"Tech", desc:"Turn raw data into insights using SQL, Excel, Python, Tableau.",
+    income:"€45,000–130,000+", entry:"med", entryLabel:"Medium", time:"3-12", ai:3, wfa:4,
+    education:"Background in maths, stats, or economics helps. Google's Data Analytics certificate is a legitimate entry credential.",
+    experience:"Medium. SQL and Excel are learnable but you need to demonstrate you can interpret data, not just run queries.",
+    aiDetail:"AI generates reports and basic analysis. The safe layer is interpretation, storytelling from data, and strategic recommendations.",
+    wfaDetail:"Highly remote-compatible. Most output delivered async via dashboards and reports.",
+    tools:"SQL, Python, Tableau, Power BI, Google Sheets, Looker",
+    path:"Senior Analyst → Analytics Manager → Head of Data → Consultant",
+    findAt:"LinkedIn, Glassdoor, company career pages, DataJobs.com." },
+
+  { name:"Software Developer", cat:"tech", catLabel:"Tech", desc:"Build digital products. Frontend, backend, or full-stack. Most in-demand tech role globally.",
+    income:"€50,000–200,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:3, wfa:5,
+    education:"No degree required. Bootcamp graduates and self-taught developers are hired regularly. Portfolio matters more than credentials.",
+    experience:"Medium-high. You need to be able to actually build things. Budget 6-18 months of serious learning.",
+    aiDetail:"AI is eliminating junior entry-level tasks while increasing demand for strong senior developers. The bar to enter has risen. Commit to being genuinely good.",
+    wfaDetail:"The gold standard for WFA. Async by nature, globally in demand.",
+    tools:"VS Code, GitHub, various languages/frameworks, Docker, CI/CD tools",
+    path:"Senior Developer → Staff Engineer → Engineering Manager → CTO",
+    findAt:"GitHub Jobs, LinkedIn, AngelList, Toptal, TripleByte, HackerRank." },
+
+  { name:"Cybersecurity Analyst", cat:"tech", catLabel:"Tech", desc:"Protect systems and data from threats. Fastest-growing tech field.",
+    income:"€55,000–180,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:5, wfa:3,
+    education:"CompTIA Security+, CEH, or equivalent certifications. No degree required.",
+    experience:"Medium-high. Certifications alone aren't enough. Labs, home environments, and demonstrable practice matter.",
+    aiDetail:"AI is creating more threats, not fewer. One of the safest long-term bets in tech.",
+    wfaDetail:"Many roles are remote but some require proximity or clearance.",
+    tools:"Wireshark, Splunk, Metasploit, Nessus, SIEM platforms",
+    path:"Senior Analyst → Security Engineer → CISO",
+    findAt:"CyberSecJobs, LinkedIn, company career pages, government contractors." },
+
+  { name:"Cloud Engineer / DevOps", cat:"tech", catLabel:"Tech", desc:"Manage cloud infrastructure (AWS, Azure, GCP). Very high demand and pay.",
+    income:"€70,000–200,000+", entry:"high", entryLabel:"Experienced", time:"12+", ai:4, wfa:5,
+    education:"AWS, Azure, or GCP certifications. No degree needed.",
+    experience:"High. Not entry-level. Prior technical experience expected.",
+    aiDetail:"Infrastructure decisions and system architecture require experienced human judgment.",
+    wfaDetail:"Fully remote and globally in demand.",
+    tools:"AWS/Azure/GCP, Terraform, Docker, Kubernetes, Jenkins, GitHub Actions",
+    path:"Senior Cloud Engineer → Principal Engineer → VP Infrastructure",
+    findAt:"LinkedIn, AngelList, company career pages, AWS/Azure partner networks." },
 
   // SUPPORT
-  { name:"Customer Support Rep", cat:"support", catLabel:"Support", desc:"Handle inbound queries via chat, email, or phone. Every company needs this. Springboard into CS roles.", income:"€28,000–60,000", entry:"vlow", entryLabel:"Start today", time:"0-3", ai:2, wfa:4 },
+  { name:"Customer Support Rep", cat:"support", catLabel:"Support", desc:"Handle inbound queries via chat, email, or phone. Every company needs this. Springboard into CS roles.",
+    income:"€28,000–60,000", entry:"vlow", entryLabel:"Start today", time:"0-3", ai:2, wfa:4,
+    education:"None. Clear written communication is the bar.",
+    experience:"Very low. Empathy, patience, and clear writing get you in.",
+    aiDetail:"Basic tier-1 support is being rapidly automated by AI chatbots. The safe layer is complex issue resolution and high-value customer relationships. This role is a starting point, not a long-term destination.",
+    wfaDetail:"Most roles are remote. Some require specific timezone coverage.",
+    tools:"Zendesk, Intercom, Freshdesk, Slack, Google Workspace",
+    path:"Customer Success Manager → Account Manager → Support Team Lead",
+    findAt:"WeWorkRemotely, RemoteOK, SupportDriven, company career pages." },
 
   // EDUCATION
-  { name:"Online English Teacher", cat:"education", catLabel:"Education", desc:"Teach English to non-native speakers. Flexible hours, high global demand.", income:"€12–35/hr", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4 },
-  { name:"Online Course Creator", cat:"education", catLabel:"Education", desc:"Build and sell courses on Skool, Teachable, Udemy, Kajabi.", income:"€0–100,000+/mo", entry:"high", entryLabel:"Experienced", time:"12+", ai:4, wfa:5 },
-  { name:"Freelance Coach / Consultant", cat:"education", catLabel:"Education", desc:"Sell your expertise 1:1 in any niche. Track record is the credential.", income:"€1,500–30,000+/mo", entry:"high", entryLabel:"Experienced", time:"12+", ai:5, wfa:5 },
+  { name:"Online English Teacher", cat:"education", catLabel:"Education", desc:"Teach English to non-native speakers. Flexible hours, high global demand.",
+    income:"€12–35/hr", entry:"low", entryLabel:"Low barrier", time:"0-3", ai:3, wfa:4,
+    education:"TEFL or CELTA certificate, completable online in a few weeks. Some platforms require a degree, many don't.",
+    experience:"Low. Native or near-native English speaker with a TEFL is enough to start.",
+    aiDetail:"AI language tools are improving. The human connection and speaking practice keep teachers relevant. Not a long-term high-ceiling play.",
+    wfaDetail:"Remote by nature but requires stable internet and sometimes specific hours for student timezones.",
+    tools:"Zoom, Google Classroom, Cambly, iTalki, Preply",
+    path:"Specialist tutor → Course creator → Own language school",
+    findAt:"iTalki, Preply, Cambly, VIPKid, Teach Away." },
+
+  { name:"Online Course Creator", cat:"education", catLabel:"Education", desc:"Build and sell courses on Skool, Teachable, Udemy, Kajabi.",
+    income:"€0–100,000+/mo", entry:"high", entryLabel:"Experienced", time:"12+", ai:4, wfa:5,
+    education:"None. Credibility and results matter more than credentials.",
+    experience:"High. You need genuine expertise and the patience to build an audience before the income comes.",
+    aiDetail:"Content can be AI-assisted but trust, personality, and community are irreplaceable.",
+    wfaDetail:"Fully async once built.",
+    tools:"Skool, Teachable, Kajabi, Canva, Loom, Stripe",
+    path:"Course creator → Community leader → Full education business",
+    findAt:"Build your own. No one hires course creators — you create the product and the audience." },
+
+  { name:"Freelance Coach / Consultant", cat:"education", catLabel:"Education", desc:"Sell your expertise 1:1 in any niche. Track record is the credential.",
+    income:"€1,500–30,000+/mo", entry:"high", entryLabel:"Experienced", time:"12+", ai:5, wfa:5,
+    education:"None. Your track record and client results are the only credential.",
+    experience:"High. You need real results and the ability to package and sell your knowledge.",
+    aiDetail:"Human accountability, lived experience, and trusted relationships are the product.",
+    wfaDetail:"Fully remote, calls-based, async-compatible.",
+    tools:"Zoom, Calendly, Stripe, Notion, Google Workspace, Loom",
+    path:"Group coaching → Course creation → Full consulting practice",
+    findAt:"Build your own through content, referrals, and direct outreach." },
 ];
 
 let filters = { cat:"all", time:"all", ai:"all", entry:"all" };
+let expandedId = null;
 
 function renderRoles() {
   const container = document.getElementById('rolesContainer');
@@ -400,53 +672,91 @@ function renderRoles() {
     if (filters.entry !== "all" && r.entry !== filters.entry) return false;
     return true;
   });
-
   document.getElementById('roleCount').textContent = filtered.length + ' role' + (filtered.length !== 1 ? 's' : '') + ' found';
-
   if (filtered.length === 0) {
     container.innerHTML = '<div class="no-results">No roles match your current filters. Try broadening your selection.</div>';
     return;
   }
-
-  container.innerHTML = filtered.map(r => {
+  container.innerHTML = filtered.map((r, i) => {
     const aiShields = '🛡️'.repeat(r.ai);
     const wfaStars = '⭐'.repeat(r.wfa);
     const dotClass = r.entry === 'vlow' ? 'dot-green' : r.entry === 'low' ? 'dot-yellow' : r.entry === 'med' ? 'dot-orange' : 'dot-red';
-
-    return `<div class="role-card">
-      <div class="role-info">
-        <h3>${r.name}</h3>
-        <div class="role-category">${r.catLabel}</div>
-        <div class="role-desc">${r.desc}</div>
-        <div class="role-meta">
-          <span class="meta-tag meta-income">${r.income}</span>
-          <span class="meta-tag meta-entry"><span class="entry-dot ${dotClass}"></span>${r.entryLabel}</span>
-          <span class="meta-tag meta-wfa">WFA ${wfaStars}</span>
+    const isExpanded = expandedId === r.name;
+    return `<div class="role-card${isExpanded ? ' expanded' : ''}" onclick="toggleExpand('${r.name.replace(/'/g,"\\'")}')">
+      <div class="role-header">
+        <div class="role-info">
+          <h3>${r.name}</h3>
+          <div class="role-category">${r.catLabel}</div>
+          <div class="role-desc">${r.desc}</div>
+          <div class="role-meta">
+            <span class="meta-tag meta-income">${r.income}</span>
+            <span class="meta-tag meta-entry"><span class="entry-dot ${dotClass}"></span>${r.entryLabel}</span>
+            <span class="meta-tag meta-wfa">WFA ${wfaStars}</span>
+            <span class="meta-tag meta-ai">${aiShields}</span>
+          </div>
         </div>
       </div>
-      <div class="role-badges">
-        <div class="ai-badge">${aiShields}</div>
+      <div class="role-detail">
+        <div class="detail-grid">
+          <div>
+            <div class="detail-section">
+              <div class="detail-label">Education</div>
+              <div class="detail-value">${r.education}</div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-label">Experience</div>
+              <div class="detail-value">${r.experience}</div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-label">Tools</div>
+              <div class="detail-value">${r.tools}</div>
+            </div>
+          </div>
+          <div>
+            <div class="detail-section">
+              <div class="detail-label">WFA Viability</div>
+              <div class="detail-value">${r.wfaDetail}</div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-label">AI-Proof Assessment</div>
+              <div class="detail-value">${r.aiDetail}</div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-label">Where to Find</div>
+              <div class="detail-value">${r.findAt}</div>
+            </div>
+          </div>
+        </div>
+        <div class="path-forward">
+          <strong>Path forward:</strong> ${r.path}
+        </div>
       </div>
+      ${!isExpanded ? '<div class="click-hint">Click to expand</div>' : ''}
     </div>`;
   }).join('');
 }
 
+function toggleExpand(name) {
+  expandedId = expandedId === name ? null : name;
+  renderRoles();
+}
+
 document.querySelectorAll('.filter-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
     const filterType = btn.dataset.filter;
     const value = btn.dataset.value;
     filters[filterType] = value;
-
-    // Update active states within this filter group
     btn.closest('.filter-options').querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-
+    expandedId = null;
     renderRoles();
   });
 });
 
 function resetFilters() {
   filters = { cat:"all", time:"all", ai:"all", entry:"all" };
+  expandedId = null;
   document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
   document.querySelectorAll('.filter-btn[data-value="all"]').forEach(b => b.classList.add('active'));
   renderRoles();
