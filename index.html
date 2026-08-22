@@ -2,20 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>Remote Role Finder — The Balkan Renaissance</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
+/* Hard reset to override GitHub Pages theme */
+html, body, div, span, h1, h2, h3, h4, p, a, button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  vertical-align: baseline;
+  background: transparent;
+}
 * { margin:0; padding:0; box-sizing:border-box; }
+html { font-size: 16px !important; }
+body { font-size: 16px !important; }
 body {
-  background: #1C1610;
-  color: #F5EDE0;
-  font-family: 'EB Garamond', Georgia, serif;
+  background: #1C1610 !important;
+  color: #F5EDE0 !important;
+  font-family: 'EB Garamond', Georgia, serif !important;
+  font-size: 16px !important;
   min-height: 100vh;
-  line-height: 1.6;
-  width: 100%;
-  max-width: 100%;
+  line-height: 1.6 !important;
+  width: 100% !important;
+  max-width: 100% !important;
   overflow-x: hidden;
+  padding: 0 !important;
+  margin: 0 !important;
 }
 
 /* Header */
@@ -26,15 +45,15 @@ body {
   width: 100%;
 }
 .header h1 {
-  font-family: 'Cinzel', serif;
-  font-size: 32px;
-  color: #F5EDE0;
+  font-family: 'Cinzel', serif !important;
+  font-size: 32px !important;
+  color: #F5EDE0 !important;
   letter-spacing: 0.15em;
   margin-bottom: 8px;
 }
 .header p {
-  font-size: 17px;
-  color: rgba(196,168,130,0.6);
+  font-size: 17px !important;
+  color: rgba(196,168,130,0.6) !important;
   font-style: italic;
   max-width: 800px;
   margin: 0 auto;
@@ -62,13 +81,13 @@ body {
 }
 .filter-options { display: flex; flex-wrap: wrap; gap: 6px; }
 .filter-btn {
-  font-family: 'EB Garamond', serif;
-  font-size: 14px;
-  padding: 6px 14px;
-  border: 1px solid rgba(196,168,130,0.25);
-  border-radius: 20px;
-  background: rgba(42,32,24,0.6);
-  color: rgba(245,237,224,0.7);
+  font-family: 'EB Garamond', Georgia, serif !important;
+  font-size: 14px !important;
+  padding: 6px 14px !important;
+  border: 1px solid rgba(196,168,130,0.25) !important;
+  border-radius: 20px !important;
+  background: rgba(42,32,24,0.6) !important;
+  color: rgba(245,237,224,0.7) !important;
   cursor: pointer;
   transition: all 0.2s;
   white-space: nowrap;
@@ -147,20 +166,20 @@ body {
   margin-bottom: 6px;
 }
 .role-info h3 {
-  font-family: 'Cinzel', serif;
-  font-size: 17px;
-  color: #F5EDE0;
+  font-family: 'Cinzel', serif !important;
+  font-size: 17px !important;
+  color: #F5EDE0 !important;
   letter-spacing: 0.08em;
 }
 .role-category {
-  font-size: 13px;
-  color: rgba(196,168,130,0.5);
+  font-size: 13px !important;
+  color: rgba(196,168,130,0.5) !important;
   font-style: italic;
   margin-bottom: 8px;
 }
 .role-desc {
-  font-size: 15px;
-  color: rgba(245,237,224,0.7);
+  font-size: 15px !important;
+  color: rgba(245,237,224,0.7) !important;
   margin-bottom: 12px;
   line-height: 1.5;
 }
@@ -171,9 +190,9 @@ body {
   align-items: center;
 }
 .meta-tag {
-  font-size: 13px;
-  padding: 3px 10px;
-  border-radius: 12px;
+  font-size: 13px !important;
+  padding: 3px 10px !important;
+  border-radius: 12px !important;
   white-space: nowrap;
 }
 .meta-income {
